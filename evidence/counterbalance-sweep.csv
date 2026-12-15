@@ -1,0 +1,13 @@
+shoulder_delta_deg,overlap_bracket_mm3,overlap_pulley_mm3,overlap_spring_mm3
+-90,0.0,0.0,0.0
+-60,0.0,0.0,0.0
+-30,0.0,0.0,0.0
+0,0.0,0.0,0.0
+30,0.0,0.0,0.0
+60,0.0,0.0,0.0
+90,0.0,0.0,0.0
+
+bracket-vs-fork,0.0
+bracket-vs-upper,0.0
+clip-vs-fork,0.0
+clip-vs-upper,0.0

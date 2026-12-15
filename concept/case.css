@@ -1,0 +1,22 @@
+body.case{--bg:#f3efe3;--fg:#20211e;--grey:#55554d;--hot:#a43806;--mark:#fc5a12;--panel:#e5e0d2;--line:color-mix(in srgb,var(--fg) 24%,transparent);padding:0 5%;color-scheme:light;max-width:1740px}
+body[data-scheme=reader]{--bg:#dbe8f0;--fg:#142c3a;--grey:#3d5867;--panel:#c5d9e4;--hot:#0a5286;--mark:#116da9}
+body[data-scheme=boat]{--bg:#d8d2b9;--fg:#292e1b;--grey:#50513c;--panel:#c6c1a7;--hot:#744127;--mark:#82502d}
+body[data-scheme=maze]{--bg:#ffda68;--fg:#24221b;--grey:#54451f;--panel:#f3c445;--hot:#863508;--mark:#9e430c}
+body[data-scheme=vision]{--bg:#123dc3;--fg:#f6faff;--grey:#d2e1ff;--panel:#0d30a0;--hot:#b3dfec;--mark:#b3dfec;color-scheme:dark}
+.case header{height:92px;gap:4.8vw;justify-content:start}
+.brand{display:flex;align-items:center;font:800 clamp(32px,3.4vw,60px)/1 Manrope;letter-spacing:-.067em;word-spacing:.06em;gap:.37em;white-space:nowrap}
+.brand svg{width:1.5em;fill:var(--mark);transform:rotate(-12deg)}
+.case header div{font-size:14px;line-height:1.35}.about{margin-left:auto;font-weight:550;font-size:16px}
+.case h1{font-weight:780;line-height:1;letter-spacing:-.071em}
+h2{font-weight:720}.identity p,.spread p:not(.mono),.sources p{color:var(--fg)}
+.identity .mono,.spread .mono{color:var(--hot);font-weight:600}
+.spread .mono:before,.chapters a[aria-current]:before{content:"";display:inline-block;width:9px;height:9px;margin-right:9px;background:var(--mark);border-radius:2px}
+.chapters{background:var(--bg);font-weight:600}.chapters a[aria-current]:before{display:none}
+.chapters a[aria-current]{box-shadow:0 3px var(--mark)}
+.open{background:var(--panel)}.open img{filter:none}
+.exhibit .open{background:none}.exhibit .open img{filter:drop-shadow(0 14px 10px #0a14231e)}
+.demo,.metric,figure.instrument,dialog{--bg:#1b1e21;--fg:#fff;--grey:#d5dadd;--hot:#ff975a;--line:#53616b;color:var(--fg);color-scheme:dark}
+.demo .open{background:#262d33}figcaption{align-items:flex-start}.src{color:var(--hot);text-decoration-color:currentColor}
+.case footer{gap:16px}.case footer a{padding-block:10px}
+@media(max-width:730px){.case header{height:70px}.case header div{display:none}.brand{font-size:29px}.about{font-size:14px}.case h1{letter-spacing:-.067em}.case footer{font-size:11px;gap:8px}.chapters{gap:8px}}
+@media(max-width:365px){.case header{gap:6px}.brand{font-size:25px}.about{font-size:13px}}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-labelledby="t d">
+<title id="t">LC support rail • fit review, millimetres</title><desc id="d">Plan view at the light axis. The shutter extends to Y 30, with a 12 mm gap to a rail starting at Y 42. End view compares a 24 mm rail that missed the frame with a 44 mm rail spanning a 32 mm opening.</desc>
+<defs><marker id="a" markerWidth="7" markerHeight="7" orient="auto-start-reverse" refX="5" refY="3.5"><path d="M0 0L6 3.5L0 7" fill="#163952"/></marker></defs>
+<rect width="960" height="580" fill="#f6f9fa"/>
+<g font-family="Arial,sans-serif" fill="#163952">
+<text x="38" y="48" font-size="27" font-weight="700">Shutter clearance</text><text x="919" y="46" font-size="16" text-anchor="end">Interface study   /   mm</text>
+<path d="M38 71H921M38 489H921" stroke="#92aebf"/>
+<g font-size="15" letter-spacing="1"><text x="38" y="100">01    PLAN   /   ENVELOPES</text><text x="629" y="100">02    RAIL AT FRAME</text></g>
+<g stroke="#244e65" fill="#ccdce5" stroke-width="1.6">
+<rect x="90" y="168" width="486" height="28" fill="#7daeca"/>
+<path d="M34 124H90V264H34Z"/><rect x="516" y="196" width="60" height="100"/>
+<rect x="516" y="296" width="60" height="136"/><rect x="454" y="316" width="160" height="96" fill="#90b8bd"/>
+<rect x="222" y="308" width="232" height="112"/><rect x="34" y="308" width="80" height="112"/>
+<rect x="114" y="244" width="108" height="240" fill="#2a414f"/>
+<path d="M114 384h108v40H114" fill="none" stroke="#b0c6cc"/>
+<rect x="665" y="175" width="70" height="270" fill="#dce4e8"/><rect x="665" y="230" width="70" height="160" fill="#f6f9fa"/>
+<rect x="735" y="200" width="35" height="220" fill="#7daeca"/>
+<path d="M735 200v30M735 390v30" stroke="#007460" stroke-width="6"/>
+<rect x="735" y="250" width="35" height="120" stroke-dasharray="5 4" fill="#f5cea0" stroke="#b36313"/>
+</g>
+<path d="M30 364H616" stroke="#067887" stroke-dasharray="10 5"/>
+<g stroke="#163952" fill="none"><path d="M90 121V168M576 121V168M222 244H290M222 196H290M770 200H895M770 420H895"/><path d="M93 136H573M270 198V242M873 203V417" marker-start="url(#a)" marker-end="url(#a)"/></g>
+<g font-size="17"><text x="312" y="129">121.5</text><text x="285" y="227">12 clear</text><text x="123" y="343" fill="#fff">LCC1620A</text><text x="294" y="349">Optical tube</text><text x="480" y="349">Source</text><text x="882" y="316">44</text><text x="684" y="316">32</text><text x="781" y="316" fill="#934400">24</text><text x="628" y="146">6 mm overlap per web</text><text x="631" y="475">Orange marks the earlier rail.</text></g>
+<text x="38" y="526" font-size="19" font-weight="700">Proposed rail   /   121.5 × 7 × 44</text>
+<text x="38" y="555" font-size="16">Static geometry only. Verify mounting holes, joint stiffness, optical alignment and connector access.</text></g></svg>
