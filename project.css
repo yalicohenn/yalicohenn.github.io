@@ -55,3 +55,6 @@ body.case{--base:var(--bg);--blue:#123dcd}
 @media(max-width:900px){.case .spread p:not(.mono){max-width:62ch}.closing,.depth{grid-template-columns:1fr;gap:12px;padding:38px 0}.closing h2{margin:0}.case .spread{padding:52px 0}.depth .film{margin-bottom:18px}}
 @media(max-width:670px){.case.dreams .exhibit{background-position:right bottom 53px;background-size:auto 204px}.fieldrow{grid-template-columns:1fr;gap:25px;margin-bottom:45px}.fieldrow img{height:auto;max-height:355px}.fieldrow video{height:428px}.case .chapters{gap:13px;padding:15px 0}.probe .readout{font-size:12px}.record summary{font-size:15px}.record img{max-height:none}.fieldrow figcaption{margin-top:7px}}
 @media(max-width:365px){.case .chapters{gap:9px;font-size:11px}}
+/* 15 Dec: tighter desktop rhythm and capped wide figures */
+@media(min-width:901px){.case .spread{padding:clamp(44px,4.6vw,64px) 0}.wide{margin-bottom:clamp(36px,4vw,56px);max-width:960px}.wide .open img{width:auto;max-width:100%;max-height:min(66vh,580px);margin:0 auto}}
+.cad .open{background:#f6f6f2}
