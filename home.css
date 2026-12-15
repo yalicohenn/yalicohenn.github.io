@@ -46,3 +46,12 @@ h4{font-weight:540;margin-top:14px}.resume-row>:last-child{justify-self:end}.min
 h1{letter-spacing:-.063em;word-spacing:.087em}
 @media(min-width:1031px) and (max-height:800px){.mast{height:66px}.hero{padding:24px 0}.drawing{width:92%;justify-self:end}.gallery img{height:min(14vw,22vh)}.work{padding-top:20px}.intro p{margin:.7em 0 1em}.label{padding-bottom:12px}}
 @media(prefers-reduced-motion:reduce){.gallery a:hover img{transform:none}}
+/* 15 Dec: education logo and contact */
+.school{margin:0 0 10px}.school img{height:58px;width:auto;display:block}
+.contacts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.contacts li{display:flex;flex-direction:column;gap:3px;border-top:1px solid #abb4bd;padding-top:10px;min-width:0}
+.contacts a,.contacts b{font-weight:620;font-size:17px;color:var(--blue);overflow-wrap:anywhere;text-decoration:none}
+.contacts b{color:var(--ink)}
+footer .foot-contact{display:flex;gap:22px}
+@media(hover:hover){.contacts a:hover{text-decoration:underline;text-underline-offset:5px}}
+@media(max-width:670px){.contacts{grid-template-columns:1fr;gap:12px}.school img{height:48px}footer .wrap{flex-wrap:wrap;gap:14px}footer .foot-contact{gap:16px;order:3;width:100%}}
